@@ -1,6 +1,6 @@
 export const resume = {
   name: "Himanshu Patil",
-  tagline: "Full-Stack Engineer · React / Next.js / AWS · 7 Years",
+  tagline: "Full-Stack Engineer · React, TypeScript & AWS · Building AI-powered tools",
 
   // File name suggested when saving as PDF (browsers use the page title)
   pdfFileName: "Himanshu_Patil_Resume",
@@ -9,7 +9,7 @@ export const resume = {
   seo: {
     title: "Himanshu Patil — Full-Stack Engineer",
     description:
-      "Software engineer with ~7 years building scalable frontend and full-stack products using React, Next.js, Angular, and AWS. Based in Mumbai.",
+      "Full-stack engineer with 7+ years building AI-powered tools, Figma plugins and serverless products with React, Next.js, Angular, Java and AWS. Based in Mumbai.",
     url: "https://himanshupatil.dev", // ← your live domain
     ogImage: "/og.png",              // ← optional social preview image (drop in /public)
   },
@@ -24,7 +24,7 @@ export const resume = {
   },
 
   summary:
-    "Full-stack engineer with 7 years building production-grade frontend and backend systems using React, Next.js, Angular, and AWS. Architected browser extensions, reusable component systems, serverless backends, and multi-environment CI/CD pipelines. Owns end-to-end delivery from design collaboration to production, and applies AI tooling to accelerate engineering workflows.",
+    "Full-stack engineer with 7+ years shipping products end to end. Since 2021, core engineer on Cassini, a visual review platform, across its React web app, Chrome extension, Figma and Sketch plugins, AWS serverless backend and Razorpay billing. Also builds AI-powered tools at Canvs with the Claude API and generative UI.",
 
   experience: [
     {
@@ -33,12 +33,19 @@ export const resume = {
       location: "Mumbai",
       from: "Mar 2021",
       to: "Present",
+      context:
+        "Cassini (cassiniapp.com): visual review platform for images, video and live websites. Core engineer since 2021.",
       bullets: [
-        "Designed and shipped browser and design-tool integrations (Chrome extension, Figma plugin, Sketch plugin), extending product workflows to 3+ platforms.",
-        "Led Next.js development of the Cassini landing platform, re-architecting a multi-product codebase to improve build maintainability.",
-        "Architected shared API client libraries, a reusable component system and internal tooling adopted across multiple teams and repos, removing duplicated solutions and unblocking cross-product delivery.",
-        "Built serverless backend services on AWS (Lambda, API Gateway, SAM) for scalable file processing and workflow automation.",
-        "Designed CI/CD pipelines that promote a single build across multiple environments, eliminating manual release steps.",
+        "Built the Cassini review workspace (React, TanStack Query): image and video markup, pinned comments, version overlays, sharing and entitlements; moved it to Tailwind tokens and Video.js 10, with Playwright tests.",
+        "Built the ways work gets into Cassini: a Chrome extension (WXT) for reviewing live websites, Figma and Sketch plugins, and Electron desktop and menubar apps, all signing in through one shared auth handshake.",
+        "Moved Cassini's shared UI component library and API client off MUI onto design-system components.",
+        "Built Cassini's Razorpay subscription billing end to end: a React billing portal (upgrade, downgrade, cancellation, payment method, invoices) and the Java backend, designed for out-of-order webhooks and partial failures.",
+        "Built 15+ AWS SAM services behind Cassini: screenshot capture, zip export, S3 signed URLs, Cognito triggers, Freshdesk support, and an image-metadata service that replaced imgix.",
+        "Built the Cassini accounts portal (profile, password, MFA, subscriptions) and the Next.js marketing site.",
+        "Built Canvs GenUI, a generative-UI chat app (Next.js, Claude API, AWS SAM/Lambda), including a design-translate pipeline that turns a brand seed into an accessible OKLCH colour system with WCAG contrast checks.",
+        "Built the Omni Figma plugin: syncs design tokens into Figma Variables, flags drift, audits colours and contrast.",
+        "Run Bitbucket deploy pipelines for SAM, ECS and Next.js apps, promoting one build across environments.",
+        "Also: Angular 17 apps for a client platform, and Claude Code skills that automate team PRs, reviews and releases.",
       ],
     },
     {
@@ -48,21 +55,22 @@ export const resume = {
       from: "Jun 2019",
       to: "Feb 2021",
       bullets: [
-        "Led the Bryzos Dashboard migration from Angular 5 to Angular 8, modernising the architecture and removing legacy dependencies.",
-        "Built an SEO-optimised Gatsby homepage for Bryzos, improving page-load performance through bundle analysis and code splitting.",
-        "Built a dynamic form platform in Angular 9 for the Aditya Birla Health Insurance LMS, plus an Outlook add-in for email automation.",
-        "Developed features for trading and enterprise applications using React, Redux, OpenFin and Angular SSR.",
+        "Led the Bryzos Dashboard migration from Angular 5 to 8, removing legacy dependencies.",
+        "Built an SEO-optimised Gatsby homepage for Bryzos, tuned with bundle analysis and code splitting.",
+        "Built a dynamic form platform (Angular 9) for Aditya Birla Health Insurance, plus an Outlook add-in.",
+        "Built features for a trading desktop app (React, Redux, OpenFin) and Angular SSR enterprise apps.",
       ],
     },
   ],
 
   skills: [
-    { label: "Frontend", items: "JavaScript, TypeScript, React, Next.js, Angular, Gatsby, React Native, HTML/CSS, Tailwind CSS" },
-    { label: "Backend & Cloud", items: "Node.js, REST APIs, AWS Lambda, API Gateway, AWS SAM, S3, Serverless" },
-    { label: "State & Data", items: "Redux, React Query, Zustand" },
-    { label: "Build & Tooling", items: "Vite, Webpack, Rollup, Storybook, ESLint, Biome, Husky" },
-    { label: "Extensions & Integrations", items: "Chrome Extensions, Figma Plugin API, Sketch Plugins, Outlook Add-in" },
-    { label: "Dev Practices", items: "CI/CD, Git, Component Systems, Performance Optimisation, AI-assisted workflows (Claude Code, Copilot)" },
+    { label: "Languages", items: "TypeScript, JavaScript, Java, HTML/CSS" },
+    { label: "Frontend", items: "React, Next.js, Angular, TanStack Query, Zustand, Redux, Tailwind CSS" },
+    { label: "Platforms", items: "Chrome Extensions (WXT), Figma Plugin API, Sketch Plugins, Electron" },
+    { label: "Backend & AWS", items: "Node.js, Lambda, API Gateway, SAM, CloudFormation, S3, CloudFront, Cognito (Amplify)" },
+    { label: "Testing", items: "Playwright, Vitest" },
+    { label: "Tooling", items: "Vite, Webpack, Storybook, Biome, Sentry, Bitbucket Pipelines" },
+    { label: "AI", items: "Claude API, generative UI, Claude Code skills" },
   ],
 
   publications: [
@@ -77,6 +85,12 @@ export const resume = {
       outlet: "Canvs Blog",
       date: "Jul 2025",
       url: "https://canvs.in/blog/notes-on-vibe-coding",
+    },
+    {
+      title: "The tinkering mindset of a good developer",
+      outlet: "Canvs Blog",
+      date: "Oct 2024",
+      url: "https://canvs.in/blog/the-tinkering-mindset-of-a-good-developer",
     },
   ],
 
