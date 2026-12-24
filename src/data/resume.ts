@@ -36,7 +36,7 @@ export const resume = {
       context:
         "Cassini (cassiniapp.com): visual review platform for images, video and live websites. Owned its frontend technical decisions since 2021.",
       bullets: [
-        "Owned the Cassini review workspace (React) since 2022: reviewed the team's frontend code and took the hardest bugs; built plan entitlements and list virtualisation; drove its moves to TanStack Query 5, Tailwind tokens and Video.js 10.",
+        "Owned the Cassini review workspace (React) since 2022 as code reviewer and hard-bug fixer; built entitlements and virtualisation, and moved it to TanStack Query 5, Tailwind and Video.js 10.",
         "Built the ways work gets into Cassini: a Chrome extension (WXT) for reviewing live websites, Figma and Sketch plugins, and Electron desktop and menubar apps, all signing in through one shared auth handshake.",
         "Moved Cassini's shared UI component library and API client off MUI onto design-system components.",
         "Built Cassini's Razorpay billing portal (React): upgrades, downgrades, cancellation, payment method, invoices. Added the matching Java backend features, including checkout verification and out-of-order webhook handling.",
