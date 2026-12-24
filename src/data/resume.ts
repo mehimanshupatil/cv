@@ -24,7 +24,7 @@ export const resume = {
   },
 
   summary:
-    "Full-stack engineer with 7+ years shipping products end to end. Since 2021, core engineer on Cassini, a visual review platform, across its React web app, Chrome extension, Figma and Sketch plugins, AWS serverless backend and Razorpay billing. Also builds AI-powered tools at Canvs with the Claude API and generative UI.",
+    "Full-stack engineer with 7+ years shipping products end to end. Since 2021, frontend lead on Cassini, a visual review platform, working across its React web app, Chrome extension, Figma and Sketch plugins, AWS serverless backend and Razorpay billing. Also builds AI-powered tools at Canvs with the Claude API and generative UI.",
 
   experience: [
     {
@@ -34,9 +34,9 @@ export const resume = {
       from: "Mar 2021",
       to: "Present",
       context:
-        "Cassini (cassiniapp.com): visual review platform for images, video and live websites. Core engineer since 2021.",
+        "Cassini (cassiniapp.com): visual review platform for images, video and live websites. Frontend lead since 2021, owning frontend technical decisions across its apps.",
       bullets: [
-        "Core contributor to the Cassini review workspace (React): built plan entitlements and list virtualisation, and migrated it to TanStack Query 5, Tailwind design tokens and Video.js 10.",
+        "Led frontend development of the Cassini review workspace (React); built plan entitlements and list virtualisation, and drove its moves to TanStack Query 5, Tailwind tokens and Video.js 10.",
         "Built the ways work gets into Cassini: a Chrome extension (WXT) for reviewing live websites, Figma and Sketch plugins, and Electron desktop and menubar apps, all signing in through one shared auth handshake.",
         "Moved Cassini's shared UI component library and API client off MUI onto design-system components.",
         "Built Cassini's Razorpay billing portal (React): upgrades, downgrades, cancellation, payment method, invoices. Added the matching Java backend features, including checkout verification and out-of-order webhook handling.",
