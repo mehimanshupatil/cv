@@ -36,16 +36,15 @@ export const resume = {
       context:
         "Cassini (cassiniapp.com): visual review platform for images, video and live websites. Core engineer since 2021.",
       bullets: [
-        "Built the Cassini review workspace (React, TanStack Query): image and video markup, pinned comments, version overlays, sharing and entitlements; moved it to Tailwind tokens and Video.js 10, with Playwright tests.",
+        "Core contributor to the Cassini review workspace (React): built plan entitlements and list virtualisation, and migrated it to TanStack Query 5, Tailwind design tokens and Video.js 10.",
         "Built the ways work gets into Cassini: a Chrome extension (WXT) for reviewing live websites, Figma and Sketch plugins, and Electron desktop and menubar apps, all signing in through one shared auth handshake.",
         "Moved Cassini's shared UI component library and API client off MUI onto design-system components.",
         "Built Cassini's Razorpay billing portal (React): upgrades, downgrades, cancellation, payment method, invoices. Added the matching Java backend features, including checkout verification and out-of-order webhook handling.",
         "Built 15+ AWS SAM services behind Cassini: screenshot capture, zip export, S3 signed URLs, Cognito triggers, Freshdesk support, and an image-metadata service that replaced imgix.",
         "Built the Cassini accounts portal (profile, password, MFA, subscriptions) and the Next.js marketing site.",
         "Built Canvs GenUI, a generative-UI chat app (Next.js, Claude API, AWS SAM/Lambda), including a design-translate pipeline that turns a brand seed into an accessible OKLCH colour system with WCAG contrast checks.",
-        "Built the Omni Figma plugin: syncs design tokens into Figma Variables, flags drift, audits colours and contrast.",
-        "Run Bitbucket deploy pipelines for SAM, ECS and Next.js apps, promoting one build across environments.",
-        "Also: Angular 17 apps for a client platform, and Claude Code skills that automate team PRs, reviews and releases.",
+        "Ported the Omni Figma plugin's UI to React (TanStack Query, Base UI, Tailwind 4), replacing hand-rolled code with standard libraries.",
+        "Also: Angular apps for a client platform, and Claude Code skills that automate team PRs, reviews and releases.",
       ],
     },
     {
