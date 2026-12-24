@@ -38,7 +38,7 @@ export const resume = {
       bullets: [
         "Owned the Cassini review workspace (React) since 2022 as code reviewer and hard-bug fixer; built entitlements and virtualisation, and moved it to TanStack Query 5, Tailwind and Video.js 10.",
         "Built the ways work gets into Cassini: a Chrome extension (WXT) for reviewing live websites, Figma and Sketch plugins, and Electron desktop and menubar apps, all signing in through one shared auth handshake.",
-        "Moved Cassini's shared UI component library and API client off MUI onto design-system components.",
+        "Created and own Cassini's UI component library and API client library, used by every Cassini app.",
         "Built Cassini's Razorpay billing portal (React): upgrades, downgrades, cancellation, payment method, invoices. Added the matching Java backend features, including checkout verification and out-of-order webhook handling.",
         "Built 15+ AWS SAM services behind Cassini: screenshot capture, zip export, S3 signed URLs, Cognito triggers, Freshdesk support, and an image-metadata service that replaced imgix.",
         "Built the Cassini accounts portal (profile, password, MFA, subscriptions) and the Next.js marketing site.",
