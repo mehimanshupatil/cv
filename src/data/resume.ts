@@ -101,11 +101,5 @@ export const resume = {
       from: "2016",
       to: "2019",
     },
-    {
-      degree: "Diploma in Computer Technology",
-      institution: "Maharashtra State Board of Technical Education, Mumbai",
-      from: "2013",
-      to: "2016",
-    },
   ],
 };
