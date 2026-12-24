@@ -39,7 +39,7 @@ export const resume = {
         "Built the Cassini review workspace (React, TanStack Query): image and video markup, pinned comments, version overlays, sharing and entitlements; moved it to Tailwind tokens and Video.js 10, with Playwright tests.",
         "Built the ways work gets into Cassini: a Chrome extension (WXT) for reviewing live websites, Figma and Sketch plugins, and Electron desktop and menubar apps, all signing in through one shared auth handshake.",
         "Moved Cassini's shared UI component library and API client off MUI onto design-system components.",
-        "Built Cassini's Razorpay subscription billing end to end: a React billing portal (upgrade, downgrade, cancellation, payment method, invoices) and the Java backend, designed for out-of-order webhooks and partial failures.",
+        "Built Cassini's Razorpay billing portal (React): upgrades, downgrades, cancellation, payment method, invoices. Added the matching Java backend features, including checkout verification and out-of-order webhook handling.",
         "Built 15+ AWS SAM services behind Cassini: screenshot capture, zip export, S3 signed URLs, Cognito triggers, Freshdesk support, and an image-metadata service that replaced imgix.",
         "Built the Cassini accounts portal (profile, password, MFA, subscriptions) and the Next.js marketing site.",
         "Built Canvs GenUI, a generative-UI chat app (Next.js, Claude API, AWS SAM/Lambda), including a design-translate pipeline that turns a brand seed into an accessible OKLCH colour system with WCAG contrast checks.",
