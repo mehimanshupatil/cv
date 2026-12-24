@@ -87,7 +87,7 @@ export const resume = {
       name: "Open source",
       url: "https://github.com/mehimanshupatil",
       description:
-        "PRs merged into shadcn-ui/cn, WXT, vite-plugin-svgr, Electron; js-properties-to-json (npm, 1.7k/mo).",
+        "PRs merged into shadcn-ui/cn, WXT and Electron; js-properties-to-json (npm, 1.7k downloads/mo).",
     },
   ],
 
