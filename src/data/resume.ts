@@ -24,7 +24,7 @@ export const resume = {
   },
 
   summary:
-    "Full-stack engineer with 7+ years shipping products end to end. Since 2021, frontend lead on Cassini, a visual review platform, working across its React web app, Chrome extension, Figma and Sketch plugins, AWS serverless backend and Razorpay billing. Also builds AI-powered tools at Canvs with the Claude API and generative UI.",
+    "Full-stack engineer with 7+ years shipping products end to end. Since 2021, owner of frontend decisions on Cassini, a visual review platform, working across its React web app, Chrome extension, Figma and Sketch plugins, AWS serverless backend and Razorpay billing. Also builds AI-powered tools at Canvs with the Claude API and generative UI.",
 
   experience: [
     {
@@ -34,7 +34,7 @@ export const resume = {
       from: "Mar 2021",
       to: "Present",
       context:
-        "Cassini (cassiniapp.com): visual review platform for images, video and live websites. Frontend lead since 2021, owning frontend technical decisions across its apps.",
+        "Cassini (cassiniapp.com): visual review platform for images, video and live websites. Owned its frontend technical decisions since 2021.",
       bullets: [
         "Led frontend development of the Cassini review workspace (React); built plan entitlements and list virtualisation, and drove its moves to TanStack Query 5, Tailwind tokens and Video.js 10.",
         "Built the ways work gets into Cassini: a Chrome extension (WXT) for reviewing live websites, Figma and Sketch plugins, and Electron desktop and menubar apps, all signing in through one shared auth handshake.",
