@@ -9,6 +9,7 @@ const {
   summary,
   experience,
   skills,
+  projects,
   publications,
   education,
   pdfFileName,
@@ -267,6 +268,15 @@ const {
         line-height: 1.32;
       }
 
+      /* Projects */
+      .project-name {
+        color: var(--ink);
+        text-decoration: none;
+      }
+      .project-name:hover {
+        text-decoration: underline;
+      }
+
       /* Publications */
       .pub-row {
         display: flex;
@@ -423,6 +433,20 @@ const {
             ))
           }
         </div>
+      </section>
+
+      <!-- Projects & open source -->
+      <section>
+        <h2 class="section-head">Projects &amp; Open Source</h2>
+        <ul>
+          {
+            projects.map((p) => (
+              <li>
+                <a class="project-name" href={p.url}>{p.name}</a>: {p.description}
+              </li>
+            ))
+          }
+        </ul>
       </section>
 
       <!-- Publications -->
